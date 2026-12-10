@@ -1,0 +1,22 @@
+[component]
+name = "SigmaOS-install-info"
+kind = "library"
+version = "0.1.0"
+format = "rust"
+id = "install-info"
+license = "GPL-3.0-or-later"
+description = "install-info-compatible Info dir manager: START-INFO-DIR-ENTRY/INFO-DIR-SECTION parsing, sorted sectioned dir file, add/remove/test (verified vs texinfo 7.1)"
+
+[component.metadata]
+category = "system"
+branch = "main"
+docs = "README.md"
+
+[contract]
+provides = ["install-info", "sigmaos-install-info"]
+depends_on = []
+
+[maturity]
+status = "stable"
+test_evidence = "cargo test: 9 unit tests green; add/delete byte-identical vs install-info 7.1; clippy -D warnings clean; fmt clean"
+next_milestone = "--section override; .gz info files; --output/--quiet flags; dir entry compression"

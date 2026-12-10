@@ -1,0 +1,29 @@
+# AGENTS.md — SigmaOS-install-info
+
+## Build & Test
+
+```sh
+cargo build
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
+```
+
+## Rules
+
+- No unsafe code (`#![forbid(unsafe_code)]`).
+- No hardcoded secrets — env vars or secret manager only.
+- GPL-3.0-or-later. SigmaOS identity only; no upstream project references.
+- Single `main` branch; tests follow AAA pattern.
+- Component manifest: `COMPONENT.toml`. Interconnect: `tools-sigmaos.sh`.
+- NO DEMO & NO STUB — real working code only.
+
+## Component notes
+
+- Verified byte-identical vs GNU install-info 7.1 (add, delete,
+  multi-section cases).
+- `DIR_HEADER` is verbatim upstream boilerplate incl. `\x1f` line;
+  written via `\x20` escapes because `\`-continuations strip indent.
+- Entries keep declared `(file)` refs; delete/test match on
+  basename-minus-.info[.gz].
+- One info file per invocation (upstream rejects extra args).

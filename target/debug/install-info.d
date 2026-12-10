@@ -1,0 +1,1 @@
+/home/aaryansinghchauhan/sigmaos-work/SigmaOS-install-info/target/debug/install-info: /home/aaryansinghchauhan/sigmaos-work/SigmaOS-install-info/src/lib.rs /home/aaryansinghchauhan/sigmaos-work/SigmaOS-install-info/src/main.rs

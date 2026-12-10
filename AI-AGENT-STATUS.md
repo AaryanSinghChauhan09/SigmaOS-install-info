@@ -7,25 +7,26 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-install-info
-- **Description:** (no description)
+- **Description:** install-info-compatible Info dir manager: START-INFO-DIR-ENTRY/INFO-DIR-SECTION parsing, sorted sectioned dir file, add/remove/test (verified vs texinfo 7.1)
 - **Implementation:** Rust crate — 2 source file(s), ~570 LOC
-- **Language:** rust · **Maturity:** unknown
-- **Tests:** no `tests/` dir · **CI workflows:** 0
-- **Last commit:** devlog: add SigmaOS-debconf debconf-apt-progress and refresh agent status (2026-12-09)
-- **Working tree:** 3 uncommitted change(s)
+- **Language:** rust · **Maturity:** stable
+- **Tests:** no `tests/` dir · **CI workflows:** 1
+- **Last commit:** fix: mark tools-sigmaos.sh executable (2026-12-10)
+- **Working tree:** clean
 
 ## Connection status
 
-- **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-changelog.git
-- **Unpushed commits:** 0
-- **Registry:** NOT in COMPONENTS.toml
-- **Interconnect:** **MISSING** `tools-sigmaos.sh`
-- **Provides:** —
+- **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-install-info.git
+- **Unpushed commits:** 1
+- **Registry:** declared in COMPONENTS.toml
+- **Interconnect:** `tools-sigmaos.sh` present
+- **Provides:** install-info, sigmaos-install-info
 - **Depends on:** —
 
 ## AI agent rules for future development
 
-Inspired by: SigmaOS fleet conventions (distro-grade engineering discipline)
+SigmaOS engineering baseline: SigmaOS engineering conventions.
+
 Fleet-wide rules (apply to every change in this repo):
 
 - SigmaOS-native code and docs only — no upstream project references;

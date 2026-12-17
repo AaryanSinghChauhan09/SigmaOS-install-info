@@ -27,3 +27,7 @@ cargo fmt --check
 - Entries keep declared `(file)` refs; delete/test match on
   basename-minus-.info[.gz].
 - One info file per invocation (upstream rejects extra args).
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-install-info-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.

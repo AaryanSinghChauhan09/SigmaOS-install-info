@@ -1,6 +1,6 @@
 ---
 name: sigmaos-install-info-maintenance
-description: Maintain SigmaOS-install-info (system): install-info-compatible Info dir manager: START-INFO-DIR-ENTRY/INFO-DIR-SECTION parsing, sorted sectioned dir file, add/remove/test (verified vs texinfo 7.1)
+description: "Maintain SigmaOS-install-info (system): install-info-compatible Info dir manager: START-INFO-DIR-ENTRY/INFO-DIR-SECTION parsing, sorted sectioned dir file, add/remove/test (verified vs texinfo 7.1)"
 ---
 
 # SigmaOS-install-info Maintenance & Parity Skill

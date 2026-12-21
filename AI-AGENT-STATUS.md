@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-install-info
 - **Description:** install-info-compatible Info dir manager: START-INFO-DIR-ENTRY/INFO-DIR-SECTION parsing, sorted sectioned dir file, add/remove/test (verified vs texinfo 7.1)
-- **Implementation:** Rust crate — 2 source file(s), ~570 LOC
+- **Implementation:** Rust — 2 source file(s), ~570 LOC + 1 shell script(s), ~6 LOC
 - **Language:** rust · **Maturity:** stable
 - **Tests:** no `tests/` dir · **CI workflows:** 2
 - **Last commit:** docs(contributing): replace stub with fleet-standard guide (2026-12-21)

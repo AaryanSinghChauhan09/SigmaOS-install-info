@@ -6,7 +6,7 @@ install-info-compatible Info dir manager: START-INFO-DIR-ENTRY/INFO-DIR-SECTION 
 
 SigmaOS-install-info is a SigmaOS component. **Kind:** library · **Category:** system
 
-**Provides:** `install-info` `sigmaos-install-info`
+**Provides:** `install-info`, `sigmaos-install-info`
 
 **Depends on:** (none)
 

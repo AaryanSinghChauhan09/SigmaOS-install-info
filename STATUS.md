@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  install-info  sigmaos-install-info
+- Provides:  `install-info`, `sigmaos-install-info`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 

@@ -28,6 +28,12 @@ install-info [--dir-file=FILE] [--delete|--test] info-file
 `parse_info_entries`, `DirFile::{parse,add_info,remove_info,render,
 entries_for}`, `Entry::render`, `info_name`, `add`, `remove`, `test`.
 
+## What's next
+
+- Declared next milestone: --section override; .gz info files; --output/--quiet flags; dir entry compression
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## See Also
 
 - SigmaOS-shared-mime-info — freedesktop MIME database compiler

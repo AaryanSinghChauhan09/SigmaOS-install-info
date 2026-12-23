@@ -30,6 +30,14 @@
 See `AGENTS.md` — it is the authoritative rule set (build/test gates, no-unsafe, AAA tests,
 GPL-3.0-or-later, SigmaOS identity, no upstream references, fail-fast, secure defaults).
 
+### Debian-Track Readiness (Debian/Mint-style stability)
+
+1. **dpkg parity** — `install-info` is part of Debian's `dpkg`
+   toolchain; keep dir-file/section semantics identical to Debian
+   `install-info` for info-page registration on trixie systems.
+2. **Verification** — differential-test against Debian's
+   `install-info` on a trixie container.
+
 <!-- sigmaos-whats-next:begin -->
 
 ## What's next

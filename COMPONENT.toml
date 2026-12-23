@@ -17,6 +17,6 @@ provides = ["install-info", "sigmaos-install-info"]
 depends_on = []
 
 [maturity]
-status = "stable"
+status = "Stable"
 test_evidence = "cargo test: 9 unit tests green; add/delete byte-identical vs install-info 7.1; clippy -D warnings clean; fmt clean"
 next_milestone = "--section override; .gz info files; --output/--quiet flags; dir entry compression"

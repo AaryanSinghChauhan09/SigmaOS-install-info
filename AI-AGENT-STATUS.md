@@ -9,10 +9,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Component:** SigmaOS-install-info
 - **Description:** install-info-compatible Info dir manager: START-INFO-DIR-ENTRY/INFO-DIR-SECTION parsing, sorted sectioned dir file, add/remove/test (verified vs texinfo 7.1)
 - **Implementation:** Rust — 2 source file(s), ~570 LOC + 1 shell script(s), ~6 LOC
-- **Language:** rust · **Maturity:** stable
+- **Language:** rust · **Maturity:** Stable
 - **Tests:** no `tests/` dir · **CI workflows:** 2
-- **Last commit:** chore: sync Cargo.toml description from component manifest (2026-12-22)
-- **Working tree:** clean
+- **Last commit:** docs(status): add Debian-track readiness section (2026-12-23)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
@@ -25,7 +25,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## What's next
 
-- **Declared maturity:** `stable`
+- **Declared maturity:** `Stable`
 - **Next milestone:** --section override; .gz info files; --output/--quiet flags; dir entry compression
 - **Test evidence:** cargo test: 9 unit tests green; add/delete byte-identical vs install-info 7.1; clippy -D warnings clean; fmt clean
 - Declared next milestone: --section override; .gz info files; --output/--quiet flags; dir entry compression

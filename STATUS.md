@@ -42,7 +42,7 @@ GPL-3.0-or-later, SigmaOS identity, no upstream references, fail-fast, secure de
 
 ## What's next
 
-- **Declared maturity:** `stable`
+- **Declared maturity:** `Stable`
 - **Next milestone:** --section override; .gz info files; --output/--quiet flags; dir entry compression
 - **Test evidence:** cargo test: 9 unit tests green; add/delete byte-identical vs install-info 7.1; clippy -D warnings clean; fmt clean
 - Declared next milestone: --section override; .gz info files; --output/--quiet flags; dir entry compression

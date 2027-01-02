@@ -1,6 +1,7 @@
 ## SigmaOS-install-info
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-install-info — Development Plan
 - [install-info_Wiki](install-info_Wiki.md) — SigmaOS-install-info Component Wiki
 
 ## Fleet

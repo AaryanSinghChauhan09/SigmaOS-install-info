@@ -1,6 +1,6 @@
 ## SigmaOS-install-info
 
-- [Home](Home.md) — SigmaOS-install-info Wiki
+- [Home](Home.md)
 - [install-info_Wiki](install-info_Wiki.md) — SigmaOS-install-info Component Wiki
 
 ## Fleet

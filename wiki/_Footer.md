@@ -1,0 +1,1 @@
+**SigmaOS-install-info** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-install-info) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-install-info/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
